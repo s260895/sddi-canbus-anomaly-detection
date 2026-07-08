@@ -1,0 +1,6 @@
+.git
+__pycache__
+*.ipynb
+test.csv
+Dockerfile
+docker-compose.yml

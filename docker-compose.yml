@@ -1,0 +1,12 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8502:8501"
+
+  # One-off headless detection run:
+  #   docker compose --profile tools run --rm detect
+  detect:
+    build: .
+    profiles: ["tools"]
+    command: python run_detection.py --contamination 0.005
